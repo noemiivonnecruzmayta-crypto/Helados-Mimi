@@ -1,0 +1,132 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Defensa</title>
+    <link rel="stylesheet" href="tienda.css">
+</head>
+<body>
+    <header>
+        <div class="logo">
+            <div class="logo-icon">♥</div>
+            <div class="logo-text"><span>HELADOS</span>MIMI</div>
+        </div>
+        <div class="user-nav">
+            <button id="reiniciar">¿NECESITAS AYUDA?</button>
+            <div class="car">
+                <h2>&#128722</h2>
+                <ul id="carrito"></ul>
+                <p id="total">Total: 0 Bs.</p>
+                <button id="resetCart">Reiniciar</button>
+            </div>
+        </div>
+    </header>
+    <!-- Banner principal -->
+    <div class="main-banner">
+        <img src="imagenes/chocolate-fresa-vainilla-helado-sopa-de-una-toma-imágenes-muestra-un-cuenco-blanco-lleno-tres-sabores-diferentes-y-las-copas-387787490.webp">
+    </div>
+    
+    <!--Categorias de productos-->
+    <section class="product-categorias" id="ListProducts" >
+        <div class="sidebar">
+            <div class="sidebar-category">
+                <span>HELADO DE AGUA <br> 5 Bs.</span> 
+                <button onclick="agregarAlCarrito('HELADO DE AGUA', 5)">Agregar</button>
+                <p>10 Bs.</p>
+            </div>
+            <div class="sidebar-category">
+                <span>HELADO DE CREMA <br> 6 Bs.</span> 
+                <button onclick="agregarAlCarrito('HELADO DE CREMA', 6)">Agregar</button>
+                <p>10 Bs.</p>
+            </div>
+            <div class="sidebar-category">
+                <span>HELADO DE HELADIX <br> 7 BS.</span> 
+                <button onclick="agregarAlCarrito('HELADO DE HELADIX', 7)">Agregar</button>
+                <p>10 Bs.</p>
+            </div>
+            <div class="sidebar-category">
+                <span>HELADO DE HELADOVICH <br> 8 BS.</span> 
+                <button onclick="agregarAlCarrito('HELADO DE HELADOVICH', 8)"> Agregar</button>
+                <p>10 Bs.</p>
+            </div>
+            <div class="sidebar-category">
+                <span>HELADO DE HELARDO <br> 9 Bs.</span> 
+                <button onclick="agregarAlCarrito('HELADO DE HELARDO', 9)">Agregar</button>
+                <p>10 Bs.</p>
+            </div>
+            <div class="sidebar-category">
+                <span>POTE DE 1/4kg <br> 10 Bs.</span> 
+                <button onclick="agregarAlCarrito('POTE DE 1/4kg', 10)">Agregar</button>
+                <p>10 Bs.</p>
+            </div>
+
+            <audio id="sonidoClick" src="mixkit-interface-device-click-2577.wav"></audio>
+
+        </div>
+        <div class="product-grid">
+            <div>
+                <img src="imagenes/helado-cereza-frutas-que-explotan_23-2151988352.avif" alt="">
+                <h3>HELADO DE AGUA</h3>
+                <P>Las características del helado incluyen una textura cremosa y homogénea, sin cristales de hielo; un sabor intenso y definido, a menudo con ingredientes frescos como frutas y leche de calidad; y una consistencia que se derrite lentamente.</P>
+                <p>Un buen helado no debe tener una consistencia arenosa o excesivamente grasosa. </p>
+                <p><strong>5 Bs.</strong></p>
+            </div>
+            <div>
+                <img src="imagenes/201357953-hot-cream-pours-over-a-tall-ice-cream-cone-high-quality-illustration.jpg" alt="">
+                <h3>HELADO DE CREMA</h3>
+                <P>Las características del helado incluyen una textura cremosa y homogénea, sin cristales de hielo; un sabor intenso y definido, a menudo con ingredientes frescos como frutas y leche de calidad; y una consistencia que se derrite lentamente.</P>
+                <p>Un buen helado no debe tener una consistencia arenosa o excesivamente grasosa. </p>
+                <p><strong>6 Bs.</strong></p>
+            </div>
+            <div>
+                <img src="imagenes/images.jpg" alt="">
+                <h3>HELADO DE HELADIX</h3>
+                <P>Las características del helado incluyen una textura cremosa y homogénea, sin cristales de hielo; un sabor intenso y definido, a menudo con ingredientes frescos como frutas y leche de calidad; y una consistencia que se derrite lentamente.</P>
+                <p>Un buen helado no debe tener una consistencia arenosa o excesivamente grasosa. </p>
+                <p><strong>7 Bs.</strong></p>
+            </div>
+            <div>
+                <img src="imagenes/LL5PVUSHHVA3PKYQJ7G2FBMPFQ.avif" alt="">
+                <h3>HELADO DE HELADOVICH</h3>
+                <P>Las características del helado incluyen una textura cremosa y homogénea, sin cristales de hielo; un sabor intenso y definido, a menudo con ingredientes frescos como frutas y leche de calidad; y una consistencia que se derrite lentamente.</P>
+                <p>Un buen helado no debe tener una consistencia arenosa o excesivamente grasosa. </p>
+                <p><strong>8 Bs.</strong></p>
+            </div>
+            <div>
+                <img src="imagenes/images (1).jpg">
+                <h3>HELADO DE HELARDO </h3>
+                <P>Las características del helado incluyen una textura cremosa y homogénea, sin cristales de hielo; un sabor intenso y definido, a menudo con ingredientes frescos como frutas y leche de calidad; y una consistencia que se derrite lentamente.</P>
+                <p>Un buen helado no debe tener una consistencia arenosa o excesivamente grasosa. </p>
+                <p><strong>9 Bs.</strong></p>
+            </div>
+            <div>
+                <img src="imagenes/images (2).jpg" alt="">
+                <h3>POTE DE 1/4kg</h3>
+                <P>Las características del helado incluyen una textura cremosa y homogénea, sin cristales de hielo; un sabor intenso y definido, a menudo con ingredientes frescos como frutas y leche de calidad; y una consistencia que se derrite lentamente.</P>
+                <p>Un buen helado no debe tener una consistencia arenosa o excesivamente grasosa. </p>
+                <p><strong>10 Bs.</strong></p>
+                </div>
+            </div>
+        </div>
+    </section>
+    <!--Burbuja de contacto-->
+    <div class="contact-buble">
+        Comuníquese al 72532421.
+        <div class="agente-avatar"><img src="imagenes/7VEB.gif"></div>
+    </div>
+
+    <nav class="menu">
+        <ul>
+            <li><a href="file:///E:/DPW/tienda%20tercer%20bimestre/tienda.html">Inicio</a></li>
+            <li><a href="file:///E:/DPW/tienda%20tercer%20bimestre/factura.html">Factura</a></li>
+            <li><a href="file:///E:/DPW/tienda%20tercer%20bimestre/helado.html">Crear H.</a></li>
+            <li><a href="file:///E:/DPW/tienda%20tercer%20bimestre/juego.html">Juego</a></li>
+        </ul>
+    </nav>
+
+    <script src="tienda.js"></script>
+</body>
+<footer>♫♪♥ NOEMI IVONNE CRUZ MAYTA ♥♪♫</footer>
+</html>
+

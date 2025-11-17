@@ -1,0 +1,328 @@
+* {
+    margin: 2;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: Arial, Helvetica, sans-serif;
+}
+body {
+    text-align: center;
+    background: url(https://i.pinimg.com/originals/ac/a3/47/aca347c3af5405b51b8d5ebc88ef387c.gif) top/cover fixed #ccc1;
+}
+header {
+    position: sticky;
+    background: linear-gradient(to left,#000,#424,#fcc,transparent,#fcc,#424,#000);
+    color: #fff;
+    padding: 15px 20px;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    margin-bottom: 20px;
+    border-radius: .8rem;
+}
+.logo {
+    display: flex;
+    align-items: center;
+}
+.logo-icon {
+    color: #fcc;
+    font-size: 40px;
+    margin-right: 5px;
+}
+.logo-text {
+    color: #ffb;
+    font-weight: bold;
+    font-size: 35px;
+}
+.logo-text span {
+    color: #fcc;
+}
+.user-nav {
+    display: flex;
+    align-items: center;
+}
+
+.user-nav button {
+    margin-right: 70px;
+    border: none;
+    background-color: #424;
+    width: 100%;
+    padding: 1rem;
+    border-radius: .5rem;
+    color: #fcc;
+    font-weight: 700;
+    text-transform: uppercase;
+    margin-bottom: 1.2rem;
+    cursor: pointer;
+    transition: background-color .3s ease;
+    &:hover {
+        background-color: #424c;
+        color: #fcc;
+    }
+}
+
+button {
+    border: none;
+    background: linear-gradient(to left,#000,transparent,#000);
+    width: 30%;
+    padding: 1rem;
+    border-radius: .5rem;
+    color: #fcc;
+    font-weight: 700;
+    text-transform: uppercase;
+    margin-bottom: 1.2rem;
+    cursor: pointer;
+    transition: background-color .3s ease;
+    &:hover {
+        background: #fcc;
+        color: #424;
+        }
+}
+
+.sidebar-category button {
+    font-size: 12px;
+    border: none;
+    background: linear-gradient(to left,#000,transparent,#000);
+    width: 100%;
+    height: 50%;
+    padding: 5px;
+    border-radius: .5rem;
+    color: #fcc;
+    font-weight: 700;
+    text-transform: uppercase;
+    margin-bottom: 20px;
+    margin-top: 5px;
+    cursor: pointer;
+    transition: background-color .3s ease;
+    &:hover {
+        background: #fcc;
+        color: #424;
+        font-size: 10px;
+        }
+}
+
+.sidebar-category span {
+    font-size: 12px;
+    color: #fcc;
+    text-align: center;
+}
+
+.sidebar-category p {
+    color: transparent;
+    text-align: center;
+}
+
+.car {
+    border: none;
+    background-color: #fcc4;
+    width: 200%;
+    padding: 1rem;
+    border-radius: .5rem;
+    color: #000;
+    font-weight: 700;
+    text-transform: uppercase;
+    margin-bottom: 5px;
+    margin-top: 10px;
+    cursor: pointer;
+}
+
+.car h2 {
+    text-align: center;
+    color: #fcc;
+    background: transparent;
+    font-weight: bolder;
+    margin-bottom: 10px;
+}
+.car ul {
+    margin-left: 50px;
+    font-size: 10px;
+    text-align:justify;
+    color: #fcc;
+    background: transparent;
+    font-weight: bolder;
+    margin-bottom: 10px;
+}
+.car p {
+    text-align: center;
+    color: #fcc;
+    background: transparent;
+    font-weight: bolder;
+    margin-bottom: 10px;
+}
+.main-nav {
+    padding: 10px 20px;
+    border-bottom: 1px;
+}
+
+/* Banner principal */
+.main-banner {
+    width: 100%;
+    height: 380px;
+    overflow: visible;
+    position: relative;
+    border: none;
+}
+.main-banner img {
+    width: 100%;
+    height: 380px;
+    object-fit: cover;
+    border-radius: 10%;
+}
+/* Categoria de productos */
+.product-categorias {
+    display: flex;
+    height: 660px;
+    flex-wrap: wrap;
+    padding: 10px;
+    box-shadow: 0 0 5px #000;
+    justify-content: space-between;
+}
+.sidebar {
+    display: block;
+    position: sticky;
+    width: 20%;
+    height: 1000px;
+
+}
+
+.sidebar-category {
+    text-align: center;
+    height: 10%;
+    background: linear-gradient(to left,#424,transparent,#424);
+    color: #fcc;
+    padding: 8px;
+    display: block;
+    justify-content: space-between;
+    align-items: center;
+    cursor: pointer;
+    box-shadow: 0 0 2px ;
+    transition: 200ms;
+    border-radius: .8rem;
+    font-size: 12px;
+    margin: 5px;
+    margin-left: 40px;
+}
+.sidebar-category:hover{
+    transform: scale(1.1);
+}
+.product-grid {
+    width: 80%;
+    display: flex;
+    flex-wrap: wrap;
+    gap: 30px;
+    justify-content: center;
+}
+
+.product-grid img{
+    width: 100%;
+    height: 150px;
+    transition: 600ms;
+}
+.product-grid img:hover{
+    transform: scale(1.2);
+}
+.product-grid  div{
+    text-align: center;
+    margin-top: 10px;
+    border-radius: .8rem;
+    width: 150px;
+    background:linear-gradient(transparent,black,#424);
+    margin: -8px;
+    margin-top: 10px;
+    height: 610px;
+    overflow: hidden;
+    transition: 600ms;
+    text-align: center;
+}
+.product-grid div:hover{
+    background: linear-gradient(transparent,black,black,pink);
+}
+.product-grid h3{
+
+    color: #fccb;
+    font-size: 12px;
+    text-align: center;
+}
+.product-grid p{
+    margin: 5px;
+    text-align: center;
+    color: #cce;
+    font-size: 15px;
+    font-family: Georgia, 'Times New Roman', Times, serif;
+}
+.product-grid strong{
+    color: #ff9;
+}
+
+
+.contact-buble {
+    position: fixed;
+    top: 70px;
+    right: 56%;
+    background: linear-gradient(to left,#424,transparent,#424);
+    padding: 20px;
+    border-radius: 15px;
+    width: 200px;
+    font-size: 12px;
+    color: #fcc;
+}
+.agente-avatar img {
+    width: 60px;
+    height: 60px;
+    max-width: 100%;
+    border-radius: 50%;
+    position: absolute;
+    margin-left: -30px;
+}
+
+.menu{
+    height: 10%;
+    background: linear-gradient(to left,#000,#424,#fcc,transparent,#fcc,#424,#000);
+    padding: 8px;
+    margin-top: 15px;
+    align-items: center;
+    cursor: pointer;
+    border-radius: .8rem;
+    margin: 5px;
+    margin-left: 4px;
+    margin-top: 20px;
+    position: sticky;
+    top: 0;
+}
+.menu ul{
+    justify-content: center;
+    display: flex;
+    list-style: none;
+}
+.menu a{
+    text-decoration: none;
+    color: #000;
+    font-size: 14px;
+}
+span{
+    color: #000;
+}
+.menu li{
+    width: 100px;
+    transition: 300ms;
+    padding: 15px;
+    text-align: center;
+    border-radius: 40px;
+}
+.menu li:hover{
+    transform: scale(1.1);
+    background:  linear-gradient(black,pink);
+}
+a:hover{
+    font-size: 14px;
+    transform: scale(1.1);
+    color: #fee;
+}
+
+footer{
+    background-color: #000;
+    color: #fff;
+    text-align: center;
+    font-size: 12px;
+    padding: 10px 0;
+    margin-top: 100%;
+}

@@ -1,0 +1,57 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Crear tu Helado</title>
+    <link rel="stylesheet" href="helado.css">
+</head>
+<body>
+
+<h1>Crea tu Propio Helado</h1>
+
+<nav class="menu">
+    <ul>
+        <li><a href="file:///E:/DPW/tienda%20tercer%20bimestre/tienda.html">Inicio</a></li>
+        <li><a href="file:///E:/DPW/tienda%20tercer%20bimestre/factura.html">Factura</a></li>
+        <li><a href="file:///E:/DPW/tienda%20tercer%20bimestre/helado.html">Crear H.</a></li>
+        <li><a href="file:///E:/DPW/tienda%20tercer%20bimestre/juego.html">Juego</a></li>
+    </ul>
+</nav>
+
+<div id="ice-cream-form">
+    <label for="flavor">Sabor:</label>
+    <select id="flavor">
+        <option value="vainilla">Vainilla</option>
+        <option value="chocolate">Chocolate</option>
+        <option value="fresa">Fresa</option>
+        <option value="menta">Menta</option>
+    </select>
+
+    <label for="toppings">Coberturas (puedes seleccionar varias):</label>
+    <div id="toppings">
+        <label><input type="checkbox" value="chocolate" id="topping1"> Chocolate</label>
+        <label><input type="checkbox" value="granola" id="topping2"> Granola</label>
+        <label><input type="checkbox" value="frutas" id="topping3"> Frutas</label>
+        <label><input type="checkbox" value="almendras" id="topping4"> Almendras</label>
+        <label><input type="checkbox" value="almendras" id="topping5"> Nueces</label>
+        <label><input type="checkbox" value="almendras" id="topping6"> Cacahuetes picados</label>
+        <label><input type="checkbox" value="almendras" id="topping7"> Copos de maíz</label>
+        <label><input type="checkbox" value="almendras" id="topping8"> Copos de coco</label>
+        <label><input type="checkbox" value="almendras" id="topping9"> Llovizna de chocolate blanco</label>
+        <label><input type="checkbox" value="almendras" id="topping10"> Coulis de frambuesa </label>
+    </div>
+
+    <div class="button-container">
+        <button id="createIceCream">Crear Helado</button>
+        <button id="resetBtn">Reiniciar</button>
+    </div>
+</div>
+<div class="neco">
+    <div id="resultMessage"></div>
+</div>
+
+<script src="helado.js"></script>
+</body>
+<footer>♫♪♥ NOEMI IVONNE CRUZ MAYTA ♥♪♫</footer>
+</html>
